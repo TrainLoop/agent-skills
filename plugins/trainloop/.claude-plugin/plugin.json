@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "trainloop",
+  "displayName": "TrainLoop",
+  "description": "Turn bad runs into eval tests, follow them to scores, run the benchmark loop, find out why a score dropped, set up a team and save Workbench chats, through the TrainLoop MCP.",
+  "version": "0.2.2",
+  "author": {
+    "name": "TrainLoop",
+    "email": "support@trainloop.ai"
+  },
+  "homepage": "https://trainloop.ai",
+  "repository": "https://github.com/TrainLoop/agent-skills",
+  "license": "MIT",
+  "keywords": ["trainloop", "evals", "benchmark", "agents", "mcp"]
+}

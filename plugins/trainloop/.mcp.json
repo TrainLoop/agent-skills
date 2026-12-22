@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "trainloop": {
+      "type": "http",
+      "url": "https://api.trainloop.ai/v1/mcp",
+      "oauth": {
+        "clientId": "trainloop-mcp",
+        "callbackPort": 47821
+      }
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "name": "trainloop",
+  "version": "0.2.2",
+  "description": "Turn bad runs into eval tests, follow them to scores, run the benchmark loop, find out why a score dropped, set up a team and save Workbench chats, through the TrainLoop MCP.",
+  "author": {
+    "name": "TrainLoop",
+    "email": "support@trainloop.ai",
+    "url": "https://trainloop.ai"
+  },
+  "homepage": "https://trainloop.ai",
+  "repository": "https://github.com/TrainLoop/agent-skills",
+  "license": "MIT",
+  "keywords": ["trainloop", "evals", "benchmark", "agents", "mcp"],
+  "interface": {
+    "displayName": "TrainLoop",
+    "shortDescription": "Bad runs into eval tests, and the benchmark loop",
+    "longDescription": "Turn runs that went wrong into eval tests, score models on a benchmark and find out why tests fail, set up a new team, and save Workbench chats as files.",
+    "developerName": "TrainLoop",
+    "category": "Developer Tools",
+    "capabilities": ["Interactive"],
+    "websiteURL": "https://trainloop.ai",
+    "defaultPrompt": [
+      "Turn this bad run into a test.",
+      "Score my default model on all tests.",
+      "Set up my new TrainLoop team."
+    ]
+  },
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json"
+}

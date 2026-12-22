@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "trainloop",
+  "description": "Skills for working with TrainLoop from Claude Code and other AI agents.",
+  "owner": {
+    "name": "TrainLoop",
+    "email": "support@trainloop.ai"
+  },
+  "plugins": [
+    {
+      "name": "trainloop",
+      "description": "Turn bad runs into eval tests, follow them to scores, run the benchmark loop, find out why a score dropped, set up a team and save Workbench chats, through the TrainLoop MCP.",
+      "version": "0.2.2",
+      "source": "./plugins/trainloop",
+      "author": {
+        "name": "TrainLoop",
+        "email": "support@trainloop.ai"
+      },
+      "keywords": ["trainloop", "evals", "benchmark", "agents", "mcp"],
+      "homepage": "https://trainloop.ai"
+    }
+  ]
+}
